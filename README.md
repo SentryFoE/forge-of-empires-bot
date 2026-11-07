@@ -1,0 +1,69 @@
+<div align="center">
+
+# SentryFoE: Forge of Empires bot for Guild Battlegrounds
+
+**Run GbG on autopilot.** A Chrome extension that picks targets, strikes sectors the moment they open,
+keeps your army topped up, and snipes Great Buildings, from a panel on top of the game.
+
+[Website](https://sentryfoe.online) · [Setup guide](https://sentryfoe.online/docs/) · [Try the panel](https://sentryfoe.online/demo/) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/kfNY7h7Fqv)
+
+![The SentryFoE panel waiting for the next Guild Battlegrounds sector to open](images/hero-1140.webp)
+
+</div>
+
+> [!WARNING]
+> Automating gameplay is against the Forge of Empires Terms of Service, and InnoGames can act on accounts for it.
+> Using SentryFoE is your choice and your risk. Read [what actually gets accounts banned](https://sentryfoe.online/forge-of-empires-bot-ban-risk.html)
+> before you start.
+
+## What this repository is
+
+The public home of SentryFoE on GitHub: the [changelog](CHANGELOG.md), [docs](docs/), and a place to report bugs and
+suggest features. **The extension's source code is not here.** Every copy is built for one account and downloaded
+from your [dashboard](https://sentryfoe.online/dashboard.html) after you sign up.
+
+## What it does
+
+| Panel tab | What it does |
+|---|---|
+| **Run** | What the bot is doing right now, what Start will do, and why the last run ended. |
+| **Targets** | Fights your best case first: part-finished conquests, then lowest attrition, then highest VP. Or pick sectors yourself on a live map. |
+| **Army** | Record your line-up once; it is put back on before every attack. |
+| **Combat** | Fight a set number of times, until nothing is left, or non-stop. Pace, attrition limits for attack and defence sectors, and beast mode for power users. |
+| **Build** | Places the buildings you chose the moment you capture a sector. |
+| **Alerts** | A Discord message a few minutes before a sector you can attack opens. |
+| **Sniping** | Finds Great Building places worth taking, with your Arc bonus, and can snipe them for you. It never spends diamonds. |
+| **Guild Expedition** | Fights the encounters wave by wave and collects the chests. |
+| **Remote control** | Start, stop and steer the bot from your phone, through the dashboard. |
+| **Teams** | Guild leaders start and stop their members' bots and set their targets. |
+
+<p>
+  <img src="images/run.webp" width="49%" alt="The Run tab">
+  <img src="images/targets.webp" width="49%" alt="The Targets tab with the Guild Battlegrounds map">
+</p>
+
+All pictures show the real panel on a made-up board, not a real game or account.
+
+## How it works
+
+SentryFoE runs inside the Forge of Empires page in Chrome, Edge or Brave on a computer. It reads the board the game
+has already loaded and asks the game itself to act, instead of clicking on screen like a macro or an auto clicker.
+The game tab has to stay open while it runs.
+
+## Getting it
+
+1. Create an account at [sentryfoe.online](https://sentryfoe.online/login.html?tab=register). The **14-day trial is free, no card needed**.
+2. Confirm your email, link Discord, and download your copy from the dashboard.
+3. Load it in Chrome and sign in on the panel. The [setup guide](https://sentryfoe.online/docs/) has every step, with a two-minute video.
+
+$10 a month after the trial, every feature included. Nothing renews by itself.
+
+## Help, bugs and ideas
+
+- **Something broken?** [Open a bug report](../../issues/new?template=bug_report.yml). Never post your email, licence or Discord name in a public issue; for anything about your account, open a ticket on [Discord](https://discord.gg/kfNY7h7Fqv).
+- **An idea?** [Suggest a feature](../../issues/new?template=feature_request.yml).
+- **Questions:** the [FAQ](https://sentryfoe.online/#faq) and [Discord](https://discord.gg/kfNY7h7Fqv).
+
+## Not affiliated
+
+SentryFoE is not made, endorsed or supported by InnoGames. Forge of Empires is a trademark of InnoGames GmbH.

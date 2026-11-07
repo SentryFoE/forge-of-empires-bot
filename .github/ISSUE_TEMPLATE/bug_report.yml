@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in SentryFoE doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. **Don't post your email, licence, Discord name, in-game name or guild.**
+        For anything about your account or payment, open a ticket on our [Discord](https://discord.gg/kfNY7h7Fqv) instead.
+  - type: input
+    id: version
+    attributes:
+      label: SentryFoE version
+      description: Shown next to the logo at the top of the panel, e.g. v2.5.1
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options: [Run, Targets, Army, Combat, Build, Alerts, Sniping, Guild Expedition, Remote control / dashboard, Teams, Install / sign-in, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: "1. Open GbG\n2. Press Start with Fight until nothing is left\n3. ..."
+  - type: textarea
+    id: log
+    attributes:
+      label: Log lines (optional)
+      description: From the panel's Log tab. Remove player and guild names first.
+      render: text

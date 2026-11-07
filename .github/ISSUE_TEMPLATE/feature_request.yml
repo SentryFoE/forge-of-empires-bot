@@ -1,0 +1,15 @@
+name: Feature idea
+description: Something you'd like SentryFoE to do
+labels: [idea]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What were you trying to do, and what got in the way?
+      description: The problem is more useful to us than a finished solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How you imagine it working (optional)
