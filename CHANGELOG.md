@@ -4,6 +4,13 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Build tab update · 2026-12-07
+
+- **New: rules per sector on the Build tab.** Pick the buildings by a sector’s building slots and victory points. Sectors no rule fits get your build order
+- **New: load an example set of rules in one click.** “About the example” explains the idea behind it
+- **New: copy your rules into your guild chat.** Pasting them back in gives the whole guild the same rules
+- **Changed: demolish under attack never demolishes Traps.** Nothing to download: you get this by reloading the game
+
 ## v3.0.0 · 2026-12-07
 
 - **New: bot updates now load from our server.** After this download, most fixes reach you by themselves the next time you reload the game
