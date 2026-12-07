@@ -2,7 +2,52 @@
 
 Every SentryFoE release, newest first. The same list is on [sentryfoe.online](https://sentryfoe.online/#changelog).
 
-Most releases need a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html): the extension does not update itself.
+Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
+
+## v3.0.0 · 2026-12-07
+
+- **New: bot updates now load from our server.** After this download, most fixes reach you by themselves the next time you reload the game
+- **New: settings and armies per game account.** Every player on every world has their own. What you use now carries over
+- **New: remote control picks the account.** Each game account has its own settings, Start and Stop
+- **New: several of your accounts in one team.** Each is a member of its own, and you steer your own accounts even if you’re not a leader
+- **New: demolish under attack.** When another guild’s progress on one of your sectors reaches your number, the bot demolishes the buildings there. One that would let them take it sooner stays up until they are 10 advances from taking it. Off by default, on the Build tab
+- **New: when the game loses its connection during a run, the bot reloads it, opens Guild Battlegrounds and carries on.** Never after you press Stop. On by default, on the Combat tab
+- **New: the panel folds down to just the eye again.** The small bar stays too: a click on the eye brings back what was there
+- **New: Ctrl+H hides the bot, for screenshots without it.** Ctrl+H again brings it back. The bot keeps running
+- **Changed: downloading the bot no longer needs a linked Discord account.** Linking stays optional, for the customer role and reminders on Discord
+- **New: the same building can go in your build order up to three times.** One per slot
+- **Changed: instant finish finds every building on a sector, and the log says why when it skips one.**
+- **Fixed: normal mode counted wins on the centre sector as errors.** The bot could jump away from the centre or stop after five fights there. Beast mode was not affected
+- **Fixed: Guild Expedition checks your attempts and medals with the game before buying one.** It no longer buys on an old count, and it notices “out of attempts” in every language
+- **Fixed: with the game tab in the background, the pause between fights and timed strikes were stretched to about a second.**
+- **Fixed: a battle you started by hand could keep loading after the bot’s attacks on a closing sector were refused.** The “province closed” popups stay hidden
+- **Fixed: sniping miscounted the Forge Points in your packages.** It now uses the game’s own count, so packs you win or use while playing are included
+- **Changed: sniping can never use diamonds.** Packages are opened only when you allow it, and only when bar and packs cover the spot
+- **Fixed: sniping counted the Arc’s basic bonus on gold Great Building levels.** Gold levels pay your Gold Contribution Boost instead, and the sniper reads both bonuses from the game by itself
+- **Fixed: a snipe scan could list a false target if you opened Great Buildings in the game meanwhile.** Every answer from the game is now matched to its own request
+- **New: snipe scans skip buildings the game shows as WAIT or MAX, and stop when the game shows its error window.**
+- **New: the log says when “Only sectors next to ours” can’t be checked.**
+- **New: the log says when a sector marked “ignore” is attacked because “Skip sectors my guild marked ignore” is off.** Download a fresh copy from your dashboard to get this version
+
+## v2.5.3 · 2026-12-05
+
+- **New: attack only the sectors your guild marked “focus”.** A stricter option next to “Prioritise focus” — every other sector is left alone. With no marker up, autopilot waits for one and other runs stop. Download a fresh copy from your dashboard to get this version
+
+## Crypto payments · 2026-11-10
+
+- **New: pay with crypto for $9.90 a month.** Pick Crypto in the payment window on your dashboard and send USDT, USDC, Ether, Solana or Litecoin straight from your wallet or exchange
+- **PayPal stays at $12.90.** Either way it’s 30 days per payment and nothing renews by itself. Nothing to download for this update
+
+## Payments · 2026-11-10
+
+- **New: pay for your licence with PayPal, right from your dashboard.** With a PayPal account or a card, and your licence switches on straight away
+- **Changed: a licence is $12.90 for 30 days, bought one month at a time.** Nothing renews by itself, and payments are not refundable
+- **Still free for everyone until 18 December.** Nothing to download for this update
+
+## v2.5.2 · 2026-11-08
+
+- **New: the City Lab.** On the bot’s Log tab, “Open my city in the lab” opens your city in a new tab, and the lab looks for a layout with fewer roads. It runs on your own computer and is free with a SentryFoE account
+- **New: the SentryFoE icon in Chrome’s extensions page and toolbar.** Download a fresh copy from your dashboard to get this version
 
 ## v2.5.1 · 2026-11-06
 

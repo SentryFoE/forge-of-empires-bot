@@ -52,11 +52,12 @@ The game tab has to stay open while it runs.
 
 ## Getting it
 
-1. Create an account at [sentryfoe.online](https://sentryfoe.online/login.html?tab=register). The **14-day trial is free, no card needed**.
-2. Confirm your email, link Discord, and download your copy from the dashboard.
+1. Create an account at [sentryfoe.online](https://sentryfoe.online/login.html?tab=register). The **free trial needs no card**: free until 18 December, then 7 days.
+2. Confirm your email and download your copy from the dashboard.
 3. Load it in Chrome and sign in on the panel. The [setup guide](https://sentryfoe.online/docs/) has every step, with a two-minute video.
 
-$10 a month after the trial, every feature included. Nothing renews by itself.
+$12.90 for 30 days with PayPal, or $9.90 in crypto, every feature included. Nothing renews by itself.
+Since v3.0.0 most updates load by themselves the next time you reload the game.
 
 ## Help, bugs and ideas
 
