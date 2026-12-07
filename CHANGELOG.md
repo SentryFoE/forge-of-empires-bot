@@ -4,6 +4,15 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Defence army update · 2026-12-08
+
+- **New: a separate army for defence sectors.** Choose it under “Army for defence sectors” on the Army tab. Attack sectors keep your main army
+- **New: demolish under attack can watch only the sectors you pick, or all but those.** Your picks are kept for each map
+- **Changed: “Skip units below this health” goes up to 10, a unit’s full health.** A higher number saved before counts as 10
+- **Fixed: a run could stop after a snipe with “server returned an error mid-run”.** Errors from sniping and other features no longer stop the run
+- **Fixed: after a snipe, the game could answer with an “internal error”.**
+- **Fixed: the log no longer warns “storage check unavailable” on every snipe.** Nothing to download: you get this by reloading the game
+
 ## Build tab update · 2026-12-07
 
 - **New: rules per sector on the Build tab.** Pick the buildings by a sector’s building slots and victory points. Sectors no rule fits get your build order
