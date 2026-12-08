@@ -4,6 +4,12 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Card payments · 2026-12-08
+
+- **New: pay by card, Apple Pay or Google Pay.** Choose “Card or Apple Pay” when you renew on the dashboard. Same price, one month at a time
+- **Changed: Guild Expedition stops at once when the game shows its error window.** It tells you to reload the game and won’t start again until you do
+- **New: when the game’s server refuses a batch of requests, the log names them.** The run stops and asks you to reload the game. Nothing to download: you get this by reloading the game
+
 ## Snipe popup fix · 2026-12-08
 
 - **Fixed: the game’s “internal error” popup after snipes.** The last update did not stop it. The bot now reads your Forge Points from the game instead of asking the server for them
