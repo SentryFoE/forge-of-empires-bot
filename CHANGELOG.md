@@ -4,6 +4,12 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Snipe popup fix · 2026-12-08
+
+- **Fixed: the game’s “internal error” popup after snipes.** The last update did not stop it. The bot now reads your Forge Points from the game instead of asking the server for them
+- **Fixed: snipes skipped for lack of Forge Points you actually had.** Each snipe was taken off the bot’s count twice
+- **Fixed: Guild Expedition stopped when your attempts ran out instead of buying one.** With “Buy attempts with medals” on, it buys one again, within your limits. Nothing to download: you get this by reloading the game
+
 ## Defence army update · 2026-12-08
 
 - **New: a separate army for defence sectors.** Choose it under “Army for defence sectors” on the Army tab. Attack sectors keep your main army
