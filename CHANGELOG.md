@@ -4,6 +4,10 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Payment receipts · 2026-12-09
+
+- **New: an email after every payment.** It shows what you paid and your new end date. Nothing to download
+
 ## Card payments · 2026-12-08
 
 - **New: pay by card, Apple Pay or Google Pay.** Choose “Card or Apple Pay” when you renew on the dashboard. Same price, one month at a time
@@ -68,8 +72,8 @@ Since v3.0.0 most updates load by themselves the next time you reload the game. 
 
 ## Payments · 2026-11-10
 
-- **New: pay for your licence with PayPal, right from your dashboard.** With a PayPal account or a card, and your licence switches on straight away
-- **Changed: a licence is $12.90 for 30 days, bought one month at a time.** Nothing renews by itself, and payments are not refundable
+- **New: pay with PayPal, right from your dashboard.** With a PayPal account or a card, and your 30 days start straight away
+- **Changed: SentryFoE is $12.90 for 30 days, paid one month at a time.** Nothing renews by itself, and payments are not refundable
 - **Still free for everyone until 18 December.** Nothing to download for this update
 
 ## v2.5.2 · 2026-11-08
@@ -319,7 +323,7 @@ Since v3.0.0 most updates load by themselves the next time you reload the game. 
 - Security: sign-in sessions now rotate their credentials every time they renew, so a session token that ever leaked stops being usable instead of quietly lasting a month. If a retired token is replayed, every session on that account is signed out immediately
 - Security: patched all known vulnerabilities in the server's dependencies, including a high-severity one
 - Security: tightened request size limits on the sign-in and registration endpoints
-- Note: this update signs you out of the extension once. Just sign in again — your licence, saved armies and settings are untouched
+- Note: this update signs you out of the extension once. Just sign in again — your account, saved armies and settings are untouched
 
 ## v1.5.8
 
@@ -363,7 +367,7 @@ Since v3.0.0 most updates load by themselves the next time you reload the game. 
 
 ## v1.4.1
 
-- Fixed: sign-in could silently try to reach localhost instead of the real license server, on some page loads - login now resolves the server address fresh at request time instead of caching it once, too early
+- Fixed: sign-in could silently try to reach localhost instead of the real SentryFoE server, on some page loads - login now resolves the server address fresh at request time instead of caching it once, too early
 
 ## v1.4.0
 
@@ -380,7 +384,7 @@ Since v3.0.0 most updates load by themselves the next time you reload the game. 
 
 ## v1.2.0
 
-- Customer accounts, single-device licensing, and self-serve builds
+- Customer accounts, one device per account, and self-serve builds
 - New dashboard: check your plan, expiration, and device status any time
 - This site
 

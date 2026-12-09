@@ -61,7 +61,7 @@ Since v3.0.0 most updates load by themselves the next time you reload the game.
 
 ## Help, bugs and ideas
 
-- **Something broken?** [Open a bug report](../../issues/new?template=bug_report.yml). Never post your email, licence or Discord name in a public issue; for anything about your account, open a ticket on [Discord](https://discord.gg/kfNY7h7Fqv).
+- **Something broken?** [Open a bug report](../../issues/new?template=bug_report.yml). Never post your email, account details or Discord name in a public issue; for anything about your account, open a ticket on [Discord](https://discord.gg/kfNY7h7Fqv).
 - **An idea?** [Suggest a feature](../../issues/new?template=feature_request.yml).
 - **Questions:** the [FAQ](https://sentryfoe.online/#faq) and [Discord](https://discord.gg/kfNY7h7Fqv).
 
