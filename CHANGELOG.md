@@ -4,6 +4,15 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Beast mode and sniping update · 2026-12-11
+
+- **Changed: beast mode keeps its full speed when the game tab is in the background.**
+- **Changed: beast mode swaps armies with fewer requests to the game’s server.**
+- **Fixed: beast mode could swap the army twice in a row after it ran out of units.**
+- **New: the end-of-run summary says how many fights went out per request.** It also says how long the game’s server took to answer
+- **Fixed: with “Scan your guild” off, guild members who are also your friends or neighbours were still sniped.**
+- **New: “Never snipe these players” suggests names as you type.** It finds them in your friends, guild and neighbourhood. Nothing to download: you get this by reloading the game
+
 ## Payment receipts · 2026-12-09
 
 - **New: an email after every payment.** It shows what you paid and your new end date. Nothing to download
