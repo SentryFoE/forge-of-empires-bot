@@ -4,6 +4,11 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Hydra mode · 2026-12-12
+
+- **New: Hydra mode, the fastest way to fight.** Beast mode with several armies at once: each request to the game’s server carries several fresh armies and up to 20 fights. Switch it on in the Combat tab, under Beast mode
+- **New: remote control can switch Hydra mode on.** It is the third speed, next to Normal and Beast mode. Nothing to download: you get this by reloading the game
+
 ## Beast mode and sniping update · 2026-12-11
 
 - **Changed: beast mode keeps its full speed when the game tab is in the background.**
