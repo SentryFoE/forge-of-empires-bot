@@ -4,10 +4,16 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
-## Hydra mode · 2026-12-12
+## Start when GbG opens · 2026-12-15
 
-- **New: Hydra mode, the fastest way to fight.** Beast mode with several armies at once: each request to the game’s server carries several fresh armies and up to 20 fights. Switch it on in the Combat tab, under Beast mode
-- **New: remote control can switch Hydra mode on.** It is the third speed, next to Normal and Beast mode. Nothing to download: you get this by reloading the game
+- **New: start automatically when Guild Battlegrounds opens.** Turn it on under “When I press Start” on the Combat tab and leave the bot on before the season. It starts a run by itself once Guild Battlegrounds opens on your world
+- **New: the bot can pick your trial before the season.** If the game asks for one, it picks the number you set under “Trial to pick before the season”. At 0 it never picks one by itself
+- **New: mark “focus” before a sector opens.** Shortly before a sector you can attack opens, the bot puts your guild’s “focus” marker on it. Sectors that already have a marker are left as they are. Nothing to download: you get this by reloading the game
+
+## Sectors next to other guilds · 2026-12-12
+
+- **New: prioritise sectors next to other guilds.** Turn it on under “Which sectors”, or in remote control. The bot then goes for sectors that touch another guild’s sector first. Nothing to download: you get this by reloading the game
+- **Fixed: with “Scan your friends” off, friends who are also your guild members or neighbours were still sniped.** Nothing to download: you get this by reloading the game
 
 ## Beast mode and sniping update · 2026-12-11
 
