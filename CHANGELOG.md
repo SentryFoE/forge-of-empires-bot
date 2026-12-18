@@ -4,6 +4,19 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Team console and Stats · 2026-12-18
+
+- **New: a Team page for team leaders.** Every account in one list, with folders, filters such as “attrition limit over 100”, and start, stop or settings for the ticked accounts or a whole folder
+- **New: saved settings and schedules for teams.** Leaders can save settings under a name and start, stop or apply them at a set time, once or every day
+- **New: you choose whether team leaders may change your run settings.** Per account, on the Team page. Until you allow it, leaders can still only start, stop, set targets and set the pace
+- **New: a Stats page on the dashboard for each game account.** Fights, Forge Points sniped, profit and your place in your guild’s ranking
+- **Changed: sniping shows only the profit.** A “This session” card lists every snipe and the session’s total profit
+- **Changed: the in-game panel is split into sections, with “Find a setting”.**
+- **New: a random wait before each building is placed or demolished.** Set it on the Build tab
+- **Changed: in Guild Expedition, “Total medals” is the most medals for the whole run.** 0 means no limit
+- **Fixed: setting your army right after the game loads could bring up the game’s “internal error” window and stop the run.**
+- **Fixed: the bot reacts faster after a capture or when a marker changes.** Nothing to download: you get this by reloading the game
+
 ## Start when GbG opens · 2026-12-15
 
 - **New: start automatically when Guild Battlegrounds opens.** Turn it on under “When I press Start” on the Combat tab and leave the bot on before the season. It starts a run by itself once Guild Battlegrounds opens on your world
