@@ -4,6 +4,13 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## New look and GbG shop diamonds · 2026-12-26
+
+- **New: buy diamonds in the GbG shop automatically.** Turn it on under “Automatic” on the Combat tab. Set how many shop coins to keep and the highest price to pay
+- **Changed: a new look for the in-game panel.** Every setting is where it was and keeps its value. Nothing to download: you get this by reloading the game
+- **Changed: the website, the dashboard, our emails and the video guides match it.**
+- **Changed: another free trial on a game account that already had one can now be cancelled.** The bot and the dashboard then give the reason: multi-accounting
+
 ## Team console and Stats · 2026-12-18
 
 - **New: a Team page for team leaders.** Every account in one list, with folders, filters such as “attrition limit over 100”, and start, stop or settings for the ticked accounts or a whole folder

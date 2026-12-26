@@ -29,7 +29,7 @@ from your [dashboard](https://sentryfoe.online/dashboard.html) after you sign up
 | **Run** | What the bot is doing right now, what Start will do, and why the last run ended. |
 | **Targets** | Fights your best case first: part-finished conquests, then lowest attrition, then highest VP. Or pick sectors yourself on a live map. |
 | **Army** | Record your line-up once; it is put back on before every attack. |
-| **Combat** | Fight a set number of times, until nothing is left, or non-stop. Pace, attrition limits for attack and defence sectors, and beast mode for power users. |
+| **Combat** | Fight a set number of times, until nothing is left, or non-stop. Pace, attrition limits for attack and defence sectors, and beast mode for power users. Can also buy the diamonds in the GbG shop with your shop coins. |
 | **Build** | Places the buildings you chose the moment you capture a sector. |
 | **Alerts** | A Discord message a few minutes before a sector you can attack opens. |
 | **Sniping** | Finds Great Building places worth taking, with your Arc bonus, and can snipe them for you. It never spends diamonds. |
