@@ -52,7 +52,7 @@ The game tab has to stay open while it runs.
 
 ## Getting it
 
-1. Create an account at [sentryfoe.online](https://sentryfoe.online/login.html?tab=register). The **free trial needs no card**: free until 18 December, then 7 days.
+1. Create an account at [sentryfoe.online](https://sentryfoe.online/login.html?tab=register). The **7-day free trial** needs no card.
 2. Confirm your email and download your copy from the dashboard.
 3. Load it in Chrome and sign in on the panel. The [setup guide](https://sentryfoe.online/docs/) has every step, with a two-minute video.
 

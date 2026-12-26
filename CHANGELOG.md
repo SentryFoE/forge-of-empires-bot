@@ -113,8 +113,7 @@ Since v3.0.0 most updates load by themselves the next time you reload the game. 
 ## Payments · 2026-11-10
 
 - **New: pay with PayPal, right from your dashboard.** With a PayPal account or a card, and your 30 days start straight away
-- **Changed: SentryFoE is $12.90 for 30 days, paid one month at a time.** Nothing renews by itself, and payments are not refundable
-- **Still free for everyone until 18 December.** Nothing to download for this update
+- **Changed: SentryFoE is $12.90 for 30 days, paid one month at a time.** Nothing renews by itself, and payments are not refundable. Nothing to download for this update
 
 ## v2.5.2 · 2026-11-08
 
