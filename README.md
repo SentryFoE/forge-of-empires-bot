@@ -34,7 +34,7 @@ from your [dashboard](https://sentryfoe.online/dashboard.html) after you sign up
 | **Alerts** | A Discord message a few minutes before a sector you can attack opens. |
 | **Sniping** | Finds Great Building places worth taking, with your Arc bonus, and can snipe them for you. It never spends diamonds. |
 | **Guild Expedition** | Fights the encounters wave by wave and collects the chests. |
-| **Remote control** | Start, stop and steer the bot from your phone, through the dashboard. |
+| **Remote control** | The bot's whole panel on your phone: start and stop, armies, map and every setting, through the dashboard. |
 | **Teams** | Guild leaders start and stop their members' bots and set their targets. |
 
 <p>

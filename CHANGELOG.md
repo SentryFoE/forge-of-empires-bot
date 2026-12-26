@@ -4,6 +4,19 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## v3.4.0 · 2026-12-26
+
+Needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html).
+
+- **New: remote control is the bot’s whole panel on your phone.** Start and stop, switch armies, pick sectors on the map and change any setting
+- **New: a press in remote control reaches your computer at once.** It used to take up to ten seconds
+- **New: sniping, Guild Expedition, building and the log work from remote control too.**
+- **New: reload the game from your phone.** A run that was going carries on afterwards
+- **Changed: your account is tied to your computer instead of one browser.** It goes by the processor and the memory, so every tab and browser on that computer works
+- **Changed: you can switch to another computer once an hour, not once a week.**
+- **Changed: you get an email if your account is closed or your free trial is cancelled.**
+- **New: now and then an email with news or an offer.** You can switch these off under My account
+
 ## New look and GbG shop diamonds · 2026-12-26
 
 - **New: buy diamonds in the GbG shop automatically.** Turn it on under “Automatic” on the Combat tab. Set how many shop coins to keep and the highest price to pay
