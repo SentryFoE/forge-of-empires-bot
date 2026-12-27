@@ -4,6 +4,14 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Fight count fix · 2026-12-27
+
+- **Fixed: the fight count matches the game again.** Fights with two waves counted twice, and a run cut short by a reload or a closed tab was not counted at all
+- **Fixed: a run with a set number of fights does that many full fights.** Each wave used to count as one
+- **Changed: “Fights this season” goes by the game’s own count.** That puts the earlier days of this season right too
+- **Fixed: your place on the guild leaderboard was missing from the Stats page in most countries.**
+- **Fixed: the season recap lists every season once.** Nothing to download: you get this by reloading the game
+
 ## v3.4.0 · 2026-12-26
 
 Needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html).
