@@ -50,6 +50,17 @@ SentryFoE runs inside the Forge of Empires page in Chrome, Edge or Brave on a co
 has already loaded and asks the game itself to act, instead of clicking on screen like a macro or an auto clicker.
 The game tab has to stay open while it runs.
 
+## Guides
+
+- [Forge of Empires bots compared](https://sentryfoe.online/foe-bot.html): eight FoE bots, free and paid, with prices and the date of their last update
+- [FoE GbG bot](https://sentryfoe.online/guild-battlegrounds-automation.html): what auto battle in Guild Battlegrounds does
+- [FoE sniping and auto snipe](https://sentryfoe.online/foe-auto-snipe.html): the lock formula, the Arc bonus and worked examples
+- [Guild Expedition bot](https://sentryfoe.online/guild-expedition-bot.html): auto battle wave by wave
+- [Auto clicker, script, macro or bot?](https://sentryfoe.online/foe-automation.html): four ways to automate the game, and where each one breaks
+- [FoE Helper or a bot?](https://sentryfoe.online/foe-helper-alternative.html): what each one does
+- [FoE Extender vs SentryFoE](https://sentryfoe.online/sentryfoe-vs-foe-extender.html)
+- [Can a Forge of Empires bot get you banned?](https://sentryfoe.online/forge-of-empires-bot-ban-risk.html)
+
 ## Getting it
 
 1. Create an account at [sentryfoe.online](https://sentryfoe.online/login.html?tab=register). The **7-day free trial** needs no card.

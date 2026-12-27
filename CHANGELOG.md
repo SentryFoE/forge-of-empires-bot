@@ -1,6 +1,6 @@
 # Changelog
 
-Every SentryFoE release, newest first. The same list is on [sentryfoe.online](https://sentryfoe.online/#changelog).
+Every SentryFoE release, newest first. The same list is on [sentryfoe.online](https://sentryfoe.online/changelog.html).
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
