@@ -4,6 +4,15 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Updated terms · 2026-12-28
+
+- **Changed: the free trial is once per person.** We can cancel a trial started with an extra account
+- **New: you must be 18 or older, or have a parent’s permission.**
+- **New: don’t copy or resell SentryFoE, its code or the website, or take the code apart.** Unless the law allows it
+- **New: if we close your account for breaking the terms, you can’t open a new one.**
+- **New: if you send us an idea, we can use it without owing you anything.**
+- **Changed: when you sign up, you agree to the [terms](https://sentryfoe.online/terms.html).** Nothing to download: the bot itself is the same
+
 ## Fight count fix · 2026-12-27
 
 - **Fixed: the fight count matches the game again.** Fights with two waves counted twice, and a run cut short by a reload or a closed tab was not counted at all
