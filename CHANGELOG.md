@@ -4,6 +4,13 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Message when the bot stops · 2026-12-29
+
+- **New: a private Discord message when your bot stops, and why.** Link your Discord and turn on “Message me when the bot stops” in the Alerts tab. Nothing comes when you press Stop yourself
+- **New: the same when the game tab is closed or your computer goes to sleep.** That message takes about five minutes
+- **Changed: PayPal is no longer available.** Pay by card, Apple Pay, Google Pay or crypto instead, at the same prices. Days you already paid for stay on your account
+- **Fixed: the Run tab shows the real reason a run ended.** Nothing to download: you get this by reloading the game
+
 ## Updated terms · 2026-12-28
 
 - **Changed: the free trial is once per person.** We can cancel a trial started with an extra account
