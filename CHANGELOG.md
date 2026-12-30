@@ -4,6 +4,20 @@ Every SentryFoE release, newest first. The same list is on [sentryfoe.online](ht
 
 Since v3.0.0 most updates load by themselves the next time you reload the game. A release that needs a fresh download from your [dashboard](https://sentryfoe.online/dashboard.html) says so.
 
+## Bug fixes: runs, building and payments · 2026-12-30
+
+- **Fixed: beast mode carries on after one attrition limit.** With different limits for attack and defence sectors it stopped at the first one
+- **Fixed: a short connection drop no longer stops a run.** And the panel no longer asks you to sign in when the game loads while our server restarts
+- **Fixed: auto-build no longer misses a sector you take in the first seconds after it opens.**
+- **Fixed: “Demolish under attack” leaves closed sectors alone.** It could demolish the buildings on a sector you had just taken
+- **Fixed: “Start automatically when Guild Battlegrounds opens” also works in a game tab left open since the last season.**
+- **Changed: with “Use damaged units if short” off, only units at full health fight.** If that is too strict, set a lower health below it
+- **Fixed: a Guild Expedition chest that won’t open no longer keeps a run stuck.** The bot stops after three tries and says why
+- **Fixed: payments in USDC and Ether show up by themselves again.** “Sent it, but it isn’t showing up?” now takes the transaction ID of any coin
+- **Fixed: you are no longer signed out by mistake.** It could happen after a lost connection
+- **Fixed: verifying on our Discord no longer fails now and then.**
+- **Fixed: on the Team page, numbers in a filter stay the way you type them.** Nothing to download: you get this by reloading the game
+
 ## Message when the bot stops · 2026-12-29
 
 - **New: a private Discord message when your bot stops, and why.** Link your Discord and turn on “Message me when the bot stops” in the Alerts tab. Nothing comes when you press Stop yourself
